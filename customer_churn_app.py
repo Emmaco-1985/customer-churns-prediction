@@ -1,6 +1,15 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import os
+
+# Load trained model
+model_path = os.path.join(
+    os.path.dirname(__file__),
+    "random_forest_churn_model.pkl"
+)
+
+model = joblib.load(model_path)
 
 #page configuration
 st.set_page_config(page_title="Customer Churn Prediction",
