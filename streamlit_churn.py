@@ -8,7 +8,7 @@ st.set_page_config(page_title="Customer Churn Prediction",
                    )
 
 #Load trained model
-model = joblib.load("random_forest_churn_model.pk1")
+model = joblib.load("random_forest_churn_model.pkl")
 
 #Application title
 st.title("📊 Customer Churn Prediction")
