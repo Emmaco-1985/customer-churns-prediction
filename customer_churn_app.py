@@ -51,7 +51,7 @@ if st.button("Predict Churn"):
     customer['Partner'] = 0
     customer['StreamingTV'] = 0
     customer['SenoirCitizen'] = 0
-    Prediction = model.predict(customer)
+    Prediction = model.predict(customer):
     if Prediction[0]==1:
         st.error("⚠️ This customer is likely to churn.")
     else:
